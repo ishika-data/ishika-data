@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Ishika Jain 👋
 
-<!--
-**ishika-data/ishika-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I am an aspiring Data Analyst with a non-technical background, currently building real-world analytics projects using SQL, Excel and Power BI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+- SQL (MySQL)
+- Microsoft Excel
+- Power BI
+- Data Cleaning
+- Data Analysis
+- Data Visualization
+
+### Projects
+
+### Hospital ER Analytics
+- SQL Data Cleaning & Business Analysis
+- Power BI Dashboard
+- Interactive KPI Dashboard
+
+🔗 Repository:
+https://github.com/ishika-data/Hospital-ER-Analytics
+
+### Superstore Sales Dashboard
+- Excel Dashboard
+- Sales Analysis
+- KPI Reporting
+
+🔗 Repository:
+https://github.com/ishika-data/Superstore-Sales-Dashboard
+
+### Currently Learning
+- Advanced SQL
+- Power BI
+- Python for Data Analytics
+
+📫 Connect with me
+
+- LinkedIn: https://www.linkedin.com/in/ishika-jain-743081236
+- GitHub: https://github.com/ishika-data
