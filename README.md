@@ -2,7 +2,7 @@
 
 ## Aspiring Data Analyst
 
-I am an aspiring Data Analyst with a non-technical background, currently building real-world analytics projects using SQL, Excel and Power BI.
+Aspiring Data Analyst with a non-technical background, passionate about transforming raw data into meaningful business insights using SQL, Excel and Power BI. Currently building real-world analytics projects and continuously improving my data analysis skills.
 
 ### Skills
 - SQL (MySQL)
@@ -19,8 +19,9 @@ I am an aspiring Data Analyst with a non-technical background, currently buildin
 - Power BI Dashboard
 - Interactive KPI Dashboard
 
-🔗 Repository:
-https://github.com/ishika-data/Hospital-ER-Analytics
+🔗 Repository: 
+[Hospital ER Analytics](https://github.com/ishika-data/Hospital-ER-Analytics)
+
 
 ### Superstore Sales Dashboard
 - Excel Dashboard
@@ -28,7 +29,7 @@ https://github.com/ishika-data/Hospital-ER-Analytics
 - KPI Reporting
 
 🔗 Repository:
-https://github.com/ishika-data/Superstore-Sales-Dashboard
+ [Superstore Sales Dashboard](https://github.com/ishika-data/Superstore-Sales-Dashboard)
 
 📚 Currently Learning
 
@@ -37,6 +38,5 @@ https://github.com/ishika-data/Superstore-Sales-Dashboard
 - Python for Data Analysis (Pandas)
 
 📫 Connect with me
-
-- LinkedIn: https://www.linkedin.com/in/ishika-jain-743081236
-- GitHub: https://github.com/ishika-data
+💼 LinkedIn: [Ishika Jain](https://www.linkedin.com/in/ishika-jain-743081236)
+💻 GitHub: [ishika-data](https://github.com/ishika-data)
