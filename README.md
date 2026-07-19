@@ -30,10 +30,11 @@ https://github.com/ishika-data/Hospital-ER-Analytics
 🔗 Repository:
 https://github.com/ishika-data/Superstore-Sales-Dashboard
 
-### Currently Learning
-- Advanced SQL
-- Power BI
-- Python for Data Analytics
+📚 Currently Learning
+
+- Advanced SQL (Window Functions)
+- Power BI Dashboard Development
+- Python for Data Analysis (Pandas)
 
 📫 Connect with me
 
